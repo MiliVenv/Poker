@@ -1,0 +1,10 @@
+﻿  ConsoleApplication12.cpp
+C:\Users\kats1\Desktop\puzikov-poker-main\ConsoleApplication12\Deck.h(67,19): warning C4244: аргумент: преобразование "time_t" в "unsigned int", возможна потеря данных
+  (компиляция исходного файла "ConsoleApplication12.cpp")
+  
+  Game.cpp
+C:\Users\kats1\Desktop\puzikov-poker-main\ConsoleApplication12\Deck.h(67,19): warning C4244: аргумент: преобразование "time_t" в "unsigned int", возможна потеря данных
+  (компиляция исходного файла "Game.cpp")
+  
+  Создание кода...
+  ConsoleApplication12.vcxproj -> C:\Users\kats1\Desktop\puzikov-poker-main\x64\Debug\ConsoleApplication12.exe
